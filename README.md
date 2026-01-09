@@ -29,3 +29,4 @@ uvicorn app.main:app --reload --port 8000
 - `GET /api/recommend?user_id=1&limit=12` — personalized recommendations
 
 Recommender is content-based (TF‑IDF over `genres`, `overview`) with aggregation over top‑rated movies by the user. Falls back to popularity when user is new.
+# backend_fastapi_movie
